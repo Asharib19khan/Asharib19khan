@@ -1,107 +1,143 @@
-<a href="https://asharibkhan.vercel.app"><img src="./assets/masthead.svg" width="100%" alt="ASHARIB KHAN in pink neon over a rainy Karachi skyline at night: builds for crowds, capital and machines. Founder of YEEZUS, AI engineer at FlyRank, FinTech at FAST-NUCES."></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E5B,35:1E40AF,70:2563EB,100:3B82F6&height=220&section=header&text=Asharib%20Khan&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=AI%20Systems%20%7C%20FinTech%20%7C%20Live%20Event%20Tech&descSize=20&descAlignY=56&descAlign=50" width="100%"/>
+
+<h1 align="center">Asharib Khan</h1>
 
 <p align="center">
-<a href="https://asharibkhan.vercel.app"><b>Portfolio ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="https://linkedin.com/in/asharib-khan-435230301"><b>LinkedIn ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="mailto:asharib2khan@gmail.com"><b>Email ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="https://yeezus-jet.vercel.app"><b>YEEZUS ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="https://instagram.com/asharibbb_.x"><b>Instagram ↗</b></a>
-<br><br>
-<img src="https://komarev.com/ghpvc/?username=Asharib19khan&label=VISITORS&color=ff4f8b&style=flat-square&abbreviated=true" alt="Visitor count">
+  <strong>BS FinTech @ FAST-NUCES &nbsp;·&nbsp; Founder, YEEZUS &nbsp;·&nbsp; Frontend AI Engineer Intern @ FlyRank AI</strong><br/>
+  <em>Building for crowds, capital and machines, from Karachi</em>
 </p>
-
-<img src="./assets/h-work.svg" width="100%" alt="Selected work">
 
 <p align="center">
-<a href="https://github.com/Asharib19khan/fiona"><img src="./assets/p1.svg" width="49%" alt="01 Fiona: an AI finance team for small businesses. FinTechathon 2026 international track."></a>
-<a href="#case-files"><img src="./assets/p2.svg" width="49%" alt="02 BAAZ: Pakistan-wide mobility with a women-only sanctuary mode. Private."></a>
-<a href="#case-files"><img src="./assets/p3.svg" width="49%" alt="03 Battle of the Brands: event site, live voting and command deck. Ran live at FAST-NUCES. Private."></a>
-<a href="#case-files"><img src="./assets/p4.svg" width="49%" alt="04 SOST Corridor: phone-first trade trust from Kashgar to Sost. Private."></a>
-<a href="https://acmw-share-the-moment.vercel.app"><img src="./assets/p5.svg" width="49%" alt="05 Chai Connect: four apps for one ACM-W event. Live."></a>
-<a href="https://github.com/Asharib19khan/typeA_mini"><img src="./assets/p6.svg" width="49%" alt="06 Type 19c: ask Oracle 19c in plain English."></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=1000&lines=AI+copilots+that+talk+to+real+enterprise+data;FinTech+systems+for+small+businesses;Live+event+platforms+built+for+real+crowds;Founder+%40+YEEZUS+%E2%80%94+software+%26+product+studio" alt="Typing SVG"/>
 </p>
 
-<a id="case-files"></a>
-<img src="./assets/h-files.svg" width="100%" alt="Case files: open any drawer">
+<p align="center">
+  <a href="https://linkedin.com/in/asharib-khan-435230301"><img src="https://img.shields.io/badge/LinkedIn-Asharib_Khan-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
+  <a href="https://asharibkhan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-1E40AF?style=for-the-badge&logo=vercel&logoColor=white"/></a>&nbsp;
+  <a href="https://yeezus-jet.vercel.app"><img src="https://img.shields.io/badge/YEEZUS-Studio-1E40AF?style=for-the-badge&logo=rocket&logoColor=white"/></a>&nbsp;
+  <a href="mailto:asharib2khan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1E40AF?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
+  <a href="https://instagram.com/asharibbb_.x"><img src="https://img.shields.io/badge/Instagram-asharibbb__.x-1E40AF?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</p>
 
-<details>
-<summary><b>01 &nbsp;·&nbsp; Fiona</b> &nbsp;—&nbsp; <i>an AI finance team for small businesses</i></summary>
-<br>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,100:1E40AF&height=4&section=header" width="100%"/>
 
-> **Agents propose. The engine computes. The Guardian checks. The owner decides.**
+## 🧠 About Me
 
-- A **Payment Guardian** plus a **13-week cash forecast** for small and medium businesses.
-- AI agents draft decisions, a deterministic engine does the maths, and nothing moves without the owner.
-- Built for **FinTechathon 2026, International Track** (Tsinghua PBCSF × WeBank), Topic E: SME Finance Copilot.
-- `Python` OOP backend · `Next.js` frontend · `Claude` agents
+I'm a **FinTech undergraduate at FAST-NUCES Karachi (Class of 2029)** and the founder of **[YEEZUS](https://yeezus-jet.vercel.app)**, a small software and product studio. I build where money, AI and real crowds meet: **AI finance copilots**, **natural-language-to-SQL** on enterprise databases, and **live event platforms** that have to work the first time, on campus Wi-Fi, with hundreds of phones at once.
 
-[Open the repo ↗](https://github.com/Asharib19khan/fiona)
-</details>
+I work product-first: ship the real thing, test it under real load, and keep the architecture clean enough to hand over.
 
-<details>
-<summary><b>02 &nbsp;·&nbsp; BAAZ</b> &nbsp;—&nbsp; <i>Pakistan-wide mobility, safety first</i></summary>
-<br>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,100:1E40AF&height=4&section=header" width="100%"/>
 
-- On-demand rides, **intercity carpooling**, EV transit tracking and community logistics in one app.
-- **Women-only sanctuary mode**: female-to-female matching and full passenger-composition transparency before a ride.
-- Built for the whole country, not one city.
-- `Expo` rider app · `Next.js` admin · `Supabase` backend
+## ✨ Profile Snapshot
 
-<sub>Private build. Walkthrough on request.</sub>
-</details>
+| | |
+|:---|:---|
+| 🎓 **Education** | BS FinTech @ FAST-NUCES Karachi · Class of 2029 |
+| 🚀 **Founder** | [YEEZUS](https://yeezus-jet.vercel.app): software, AI and product architecture studio |
+| 💼 **Role** | Frontend AI Engineer Intern @ FlyRank AI |
+| 🤖 **Primary Focus** | AI copilots · FinTech systems · Live event platforms |
+| 🌐 **Stack** | TypeScript + Python · Next.js · FastAPI · Supabase / Postgres · Oracle 19c |
+| ⭐ **Recognition** | Star Performer at ACM DevDay '26 and PROCOM '26 |
 
-<details>
-<summary><b>03 &nbsp;·&nbsp; Battle of the Brands</b> &nbsp;—&nbsp; <i>event site, live voting, command deck</i></summary>
-<br>
+---
 
-- The public site, phone voting and a password-locked **admin command deck** for a university branding competition, **run live at FAST-NUCES** in November 2026.
-- Load-tested against a real crowd scenario: hundreds of phones sharing one campus Wi-Fi IP, so **no real vote gets silently dropped** by anti-abuse rules.
-- The admin deck shows real queries, events and live data instead of simulated logs.
-- `Next.js` · `TypeScript` · `Postgres`
+## 🎯 Current Focus
 
-<sub>Private build. Walkthrough on request.</sub>
-</details>
+- Shipping **AI agents that propose while a deterministic engine decides**, for small-business finance
+- Building **phone-first systems** that hold up under real crowds and patchy networks
+- Turning enterprise databases into **plain-English copilots** (Oracle 19c, PL/SQL)
 
-<details>
-<summary><b>04 &nbsp;·&nbsp; SOST Smart Corridor</b> &nbsp;—&nbsp; <i>read the receipt, seal it, prove it</i></summary>
-<br>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,100:1E40AF&height=4&section=header" width="100%"/>
 
-- A phone-first **trade-trust system** for the Kashgar → Khunjerab → Sost corridor.
-- Reads the receipt, seals the shipment, and proves at every checkpoint that nothing changed.
-- Works in **Urdu, English and Chinese**. Covered by 10 backend and 11 frontend tests.
-- `TypeScript` PWA · `FastAPI` backend
+## 🛠️ Tech Stack
 
-<sub>Private build. Walkthrough on request.</sub>
-</details>
+**Languages**
 
-<details>
-<summary><b>05 &nbsp;·&nbsp; Chai Connect</b> &nbsp;—&nbsp; <i>four apps, one ACM-W night</i></summary>
-<br>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB"/>
+  <img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=dotnet&logoColor=512BD4"/>
+  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_%2F_PL--SQL-111111?style=for-the-badge&logo=oracle&logoColor=F80000"/>
+</p>
 
-- Four separate apps for **ACM-W Chai Connect** at FAST-NUCES (26 Nov 2026): a student site, an auditorium display with admin, a photo drop straight to Drive, and a game desk.
-- Includes **Hide & Seek**, a physical campus game played through phones: seekers use a radar and catch hiders by scanning a rotating QR code.
-- `Next.js` · `Supabase` · `Turborepo`
+**Frontend & Mobile**
 
-[See it live ↗](https://acmw-share-the-moment.vercel.app)
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4"/>
+  <img src="https://img.shields.io/badge/Expo-111111?style=for-the-badge&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Remotion-111111?style=for-the-badge&logo=remotion&logoColor=white"/>
+</p>
 
-<details>
-<summary><b>06 &nbsp;·&nbsp; Type 19c</b> &nbsp;—&nbsp; <i>ask Oracle 19c in plain English</i></summary>
-<br>
+**Backend, Data & AI**
 
-- An enterprise **natural-language-to-SQL copilot** on Oracle Database 19c.
-- You ask in English and it writes grounded SQL and PL/SQL against the real schema.
-- `Oracle 19c` · `PL/SQL` · `Python`
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=009688"/>
+  <img src="https://img.shields.io/badge/ASP.NET-111111?style=for-the-badge&logo=dotnet&logoColor=512BD4"/>
+  <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=3ECF8E"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
+  <img src="https://img.shields.io/badge/Oracle_19c-111111?style=for-the-badge&logo=oracle&logoColor=F80000"/>
+  <img src="https://img.shields.io/badge/Claude_API-111111?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
+  <img src="https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=5C3EE8"/>
+</p>
 
-[Open the repo ↗](https://github.com/Asharib19khan/typeA_mini)
-</details>
+**Tooling & Cloud**
 
-<br>
+<p>
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
+  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=2088FF"/>
+  <img src="https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white"/>
+</p>
 
-<img src="./assets/h-now.svg" width="100%" alt="Now building">
-<img src="./assets/now.svg" width="100%" alt="What I'm building right now, from my latest public commit">
+---
 
-<img src="./assets/h-play.svg" width="100%" alt="Play me: tic-tac-toe, you are X">
+## 🏅 Recognition
+
+| Recognition | Event | Host | Date |
+|---|---|---|---|
+| ⭐ **Star Performer** (Deputy TechOps) | DevDay '26 | ACM FAST NUCES Karachi | Apr 2026 |
+| ⭐ **Star Performer** (Guest Representative) | PROCOM '26 | FAST NUCES Karachi | Jan 2026 |
+| 🌍 **International Track entry**: Fiona | FinTechathon 2026 | Tsinghua PBCSF × WeBank | 2026 |
+| 📜 AI Engineer for Developers Associate | Certification | DataCamp | Jun 2026 |
+| 📜 Software Engineer · SQL (Advanced) | Certification | HackerRank | Jun 2026 |
+| 📜 Intro to Critical Infrastructure Protection | Certification | OPSWAT Academy | Jun 2026 |
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Stack | Links |
+|:---|:---|:---|:---|
+| **Fiona** | AI finance team for small businesses: payment guardian + 13-week cash forecast. Agents propose, the engine computes, the owner decides | Python · Next.js · Claude | [Repo](https://github.com/Asharib19khan/fiona) |
+| **Battle of the Brands '26** | Event site, phone voting and admin command deck. Ran live at FAST-NUCES, load-tested so no real vote is dropped | Next.js · TypeScript · Postgres | Private · demo on request |
+| **BAAZ** | Pakistan-wide mobility: rides, intercity carpools, logistics and a women-only sanctuary mode | Expo · Next.js · Supabase | Private · demo on request |
+| **SOST Smart Corridor** | Phone-first trade trust for Kashgar → Khunjerab → Sost. Read the receipt, seal the shipment, prove nothing changed. Urdu · English · Chinese | TypeScript · FastAPI | Private · demo on request |
+| **Chai Connect** | Four apps for one ACM-W event: student site, live display, photo drop and game desk, plus a phone-radar Hide & Seek | Next.js · Supabase | [Live](https://acmw-share-the-moment.vercel.app) |
+| **Type 19c** | Enterprise natural-language-to-SQL copilot on Oracle Database 19c | Oracle 19c · PL/SQL · Python | [Repo](https://github.com/Asharib19khan/typeA_mini) |
+| **Skill Issue** | Live tournament game run at ACM DevDay '26 with gated codes, timed runs and a real-time leaderboard | C# · Unity · ASP.NET | [Repo](https://github.com/Asharib19khan/skillIssues_gettingOverIt) |
+| **KYC + AML** | Identity verification with document scanning and face matching, plus a smurfing-detection AML engine | React · FastAPI · OpenCV · Pandas | [KYC](https://github.com/Asharib19khan/kycverificationsystem) · [AML](https://github.com/Asharib19khan/aml_sys) |
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Asharib19khan&theme=transparent&hide_border=false&ring=3B82F6&fire=1D4ED8&currStreakLabel=3B82F6&sideLabels=93C5FD&dates=93C5FD&sideNums=3B82F6&currStreakNum=1D4ED8&border=1E40AF" alt="GitHub Streak"/>
+</p>
+
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,50:1E40AF,100:2563EB&height=3&section=header" width="100%"/>
+
+## 🎮 Play Tic-Tac-Toe
+
+You're **X**, my bot is **O**. Click a number, press **Submit new issue**, and a GitHub Action plays your move and answers within a minute.
 
 <!--GAME:START-->
 <img src="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/main/assets/board.svg?v=2-0" width="100%" alt="Tic-tac-toe board">
@@ -109,22 +145,59 @@
 <p align="center"><sub>Click a number, then press <b>Submit new issue</b>. Your X lands and my bot answers in about a minute.</sub></p>
 <!--GAME:END-->
 
-<img src="./assets/h-stack.svg" width="100%" alt="The toolkit">
-<img src="./assets/stack.svg" width="100%" alt="TypeScript, Python, C#, C++, Java, SQL, PL/SQL, Next.js, React, Tailwind, Three.js, Remotion, FastAPI, Flask, ASP.NET, Supabase, Postgres, Oracle 19c, Expo, Unity, OpenCV, Claude API, Cloudflare, Vercel">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,50:1E40AF,100:2563EB&height=3&section=header" width="100%"/>
 
-<img src="./assets/h-numbers.svg" width="100%" alt="By the numbers">
-<img src="./assets/stats.svg" width="100%" alt="Live GitHub stats">
-<img src="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg" width="100%" alt="Contribution graph">
+## 🐍 Contribution Snake
 
-<img src="./assets/h-record.svg" width="100%" alt="On the record">
-<img src="./assets/record.svg" width="100%" alt="Frontend AI Engineer Intern at FlyRank AI (2026–); Founder and Principal Engineer, YEEZUS (2024–); Campus Ambassador, RaqamPay (2026–); TechOps, ACM FAST Karachi (2025–); Deputy TechOps and Star Performer, ACM DevDay 26; Guest Representative and Star Performer, PROCOM 26; Fiona, FinTechathon 26 international track entry. Certified by DataCamp, HackerRank and OPSWAT.">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-light.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg"/>
+  </picture>
+</p>
 
-<img src="./assets/h-guestbook.svg" width="100%" alt="Guestbook">
+---
 
-<!--GUESTBOOK:START-->
-<sub>No signatures yet. Be the first.</sub>
+## 🧩 What I Build
 
-<p align="center"><a href="https://github.com/Asharib19khan/Asharib19khan/issues/new?title=guestbook%7Csign&body=Replace%20this%20line%20with%20your%20message%20%28letters%20and%20basic%20punctuation%2C%20up%20to%20110%20characters%29."><b>Sign the guestbook ↗</b></a></p>
-<!--GUESTBOOK:END-->
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%">
+      <strong>FinTech & AI</strong>
+      <ul>
+        <li>💳 Payment guardians and cash-flow forecasting</li>
+        <li>🧾 KYC / AML: document checks, face match, smurfing detection</li>
+        <li>🗃️ Natural-language-to-SQL copilots on Oracle 19c</li>
+        <li>🤖 Agents that propose, with a deterministic engine that decides</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <strong>Live Systems & Product</strong>
+      <ul>
+        <li>🗳️ Live voting with anti-abuse that never drops real votes</li>
+        <li>📱 Phone-first PWAs for crowds and patchy networks</li>
+        <li>🎮 Live event games with real-time leaderboards</li>
+        <li>🏪 Storefronts and admin vaults for client brands</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-<img src="./assets/footer.svg" width="100%" alt="They don't build like us.">
+---
+
+## 🤝 Open To
+
+- 🤖 **AI / FinTech engineering internships** and product engineering roles
+- 🏗️ **Client builds through YEEZUS**: web platforms, event tech, AI integrations
+- 🧪 **Hackathons** and serious collaborative builds
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E5B,100:1E40AF&height=4&section=header" width="100%"/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/asharib-khan-435230301"><img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-1E40AF?style=flat-square&logo=linkedin&logoColor=white"/></a>
+</p>
+
+<p align="center"><i>Thanks for visiting. They don't build like us.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E5B,35:1E40AF,70:2563EB,100:3B82F6&height=130&section=footer" width="100%"/>

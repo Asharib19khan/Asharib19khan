@@ -15,6 +15,11 @@ from xml.sax.saxutils import escape as esc
 sys.path.insert(0, os.path.dirname(__file__))
 from _style import *  # noqa: E402,F401
 
+# Cobalt palette to match the README; soft glow only.
+PANEL, LINE, BONE, MUTE, DIM = "#0d1117", "#1e293b", "#e2e8f0", "#64748b", "#334155"
+PINK, CYAN, VIOLET, AMBER = "#3b82f6", "#93c5fd", "#1e3a8a", "#60a5fa"
+NEON = NEON.replace('stdDeviation="9"', 'stdDeviation="4"')
+
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "data")
 README = os.path.join(ROOT, "README.md")
@@ -90,14 +95,14 @@ def render_board(g, stats):
     msg = {"playing": "YOUR MOVE, X", "X": "YOU BEAT THE BOT", "O": "THE BOT WINS THIS ONE", "draw": "DRAW. RUN IT BACK?"}[g["status"]]
     side = [("GAMES", stats["games"]), ("HUMANS WON", stats["X"]), ("BOT WON", stats["O"]), ("DRAWS", stats["draw"])]
     stat_svg = "".join(
-        f'<text x="60" y="{120 + i*78}" font-family="{SANS}" font-size="46" font-weight="900" fill="#ffe0ec" filter="url(#neon)">{v}</text>'
+        f'<text x="60" y="{120 + i*78}" font-family="{SANS}" font-size="46" font-weight="900" fill="{BONE}">{v}</text>'
         f'<text x="60" y="{146 + i*78}" font-family="{MONO}" font-size="12" font-weight="500" fill="{MUTE}" letter-spacing="2.5">{k}</text>'
         for i, (k, v) in enumerate(side))
     who = g.get("by")
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Tic-tac-toe board: {msg.lower()}">'
            f'<style>{fonts()}{BASE_CSS}{NEON_CSS}</style><defs>{GRAIN}{NEON.replace('id="neon" x="-20%" y="-60%" width="140%" height="220%"', 'id="neon" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="520"')}<clipPath id="c"><rect width="{W}" height="{H}" rx="8"/></clipPath></defs>'
            f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{PANEL}"/>'
-           f'<radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="{VIOLET}" stop-opacity=".25"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></radialGradient>'
+           f'<radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="{VIOLET}" stop-opacity=".35"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></radialGradient>'
            f'<rect width="{W}" height="{H}" fill="url(#g)"/>{grid}{marks}{stat_svg}'
            f'<g class="on" filter="url(#neon)"><text x="{W-60}" y="120" text-anchor="end" font-family="{SERIF}" font-size="44" fill="{PINK if g["status"] in ("playing", "X") else CYAN}">{msg.title()}</text></g>'
            f'<text x="{W-60}" y="160" text-anchor="end" font-family="{MONO}" font-size="12" font-weight="500" fill="{MUTE}" letter-spacing="2.5">MOVE {g["moves"]}{" · LAST: @" + esc(who.upper()) if who else ""}</text>'
@@ -155,7 +160,8 @@ def guest_md(book):
 def write_readme(g, book):
     t = open(README, encoding="utf-8").read()
     t = replace_section(t, "GAME", game_md(g))
-    t = replace_section(t, "GUESTBOOK", guest_md(book))
+    if "<!--GUESTBOOK:START-->" in t:
+        t = replace_section(t, "GUESTBOOK", guest_md(book))
     open(README, "w", encoding="utf-8", newline="\n").write(t)
 
 
