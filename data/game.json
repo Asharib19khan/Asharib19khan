@@ -1,17 +1,21 @@
 {
  "board": [
+  "O",
   "",
   "",
   "",
-  "",
-  "",
+  "X",
   "",
   "",
   "",
   ""
  ],
  "status": "playing",
- "moves": 0,
- "last": null,
- "winline": null
+ "moves": 2,
+ "last": [
+  4,
+  0
+ ],
+ "winline": null,
+ "by": "Asharib19khan"
 }
