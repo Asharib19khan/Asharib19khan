@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Type 19c">
+<style>
+.r{opacity:0;animation:rise .7s cubic-bezier(.2,1.2,.4,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px) skewX(-20deg)}60%,100%{transform:translateX(900px) skewX(-20deg)}}
+.big{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}
+.card{animation:card .8s cubic-bezier(.2,1.2,.4,1) both}@keyframes card{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a3b8f"/><stop offset="1" stop-color="#262a5c">
+<animate attributeName="stop-color" values="#262a5c;#7a3b8f;#262a5c" dur="10s" repeatCount="indefinite"/></stop></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fdf0d5" opacity=".12"/></pattern>
+<clipPath id="c"><rect width="600" height="340" rx="24"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="card" style="transform-origin:300px 170px"><g clip-path="url(#c)">
+<rect width="600" height="340" fill="url(#g)"/><rect width="600" height="340" fill="url(#dots)"/>
+<text class="big" x="580" y="310" text-anchor="end" font-family="'Arial Black','Arial Rounded MT Bold','Trebuchet MS',Arial,sans-serif" font-size="190" font-weight="900" fill="none" stroke="#fdf0d5" stroke-opacity=".18" stroke-width="3">08</text>
+<rect class="sweep" x="0" y="-40" width="140" height="420" fill="url(#sh)"/>
+<g class="r" style="animation-delay:.1s"><rect x="34" y="24" width="122" height="30" rx="15" fill="#12142b" opacity=".6"/>
+<text x="95" y="44" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fdf0d5" letter-spacing="2">S26 · E08</text></g>
+<g class="r" style="animation-delay:.15s"><rect x="436" y="24" width="130" height="30" rx="15" fill="#ffd166"/>
+<text x="501" y="44" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#12142b" letter-spacing="1.5">OPEN SOURCE</text></g>
+<g class="r" style="animation-delay:.25s">
+<text x="37" y="105" font-family="'Arial Black','Arial Rounded MT Bold','Trebuchet MS',Arial,sans-serif" font-size="38" font-weight="900" fill="#12142b" opacity=".55">Type 19c</text>
+<text x="34" y="102" font-family="'Arial Black','Arial Rounded MT Bold','Trebuchet MS',Arial,sans-serif" font-size="38" font-weight="900" fill="#fdf0d5">Type 19c</text></g>
+<text class="r" style="animation-delay:0.45s" x="34" y="170" font-family="'Trebuchet MS','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#fdf0d5">An enterprise natural-language-to-SQL</text><text class="r" style="animation-delay:0.55s" x="34" y="196" font-family="'Trebuchet MS','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#fdf0d5">copilot on Oracle Database 19c.</text><text class="r" style="animation-delay:0.65s" x="34" y="222" font-family="'Trebuchet MS','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#fdf0d5">Ask in English, get grounded queries.</text><g class="r" style="animation-delay:0.80s"><rect x="34" y="282" width="108" height="28" rx="14" fill="#12142b" opacity=".55"/><text x="88.0" y="301" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fdf0d5">Oracle 19c</text></g><g class="r" style="animation-delay:0.88s"><rect x="150" y="282" width="74" height="28" rx="14" fill="#12142b" opacity=".55"/><text x="187.0" y="301" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fdf0d5">PL/SQL</text></g><g class="r" style="animation-delay:0.96s"><rect x="232" y="282" width="74" height="28" rx="14" fill="#12142b" opacity=".55"/><text x="269.0" y="301" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fdf0d5">Python</text></g>
+</g></g>
+</svg>

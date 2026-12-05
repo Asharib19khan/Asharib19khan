@@ -1,149 +1,67 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Asharib Khan: AI systems, FinTech rails, products people actually use" src="./assets/header-dark.svg" width="100%">
-</picture>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/header.svg" width="100%" alt="ASHARIB KHAN: a sunset over the hills of Karachi. Founder of YEEZUS, FinTech at FAST-NUCES. Ships AI copilots, payment tools and live event tech."></a>
 
 <p align="center">
-  <a href="https://asharibkhan.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/asharib-khan-435230301"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:asharib2khan@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/asharibbb_.x"><b>Instagram</b></a>
+  <a href="https://asharibkhan.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-ff6f61?style=for-the-badge&labelColor=12142b" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/asharib-khan-435230301"><img src="https://img.shields.io/badge/LINKEDIN-2ec4b6?style=for-the-badge&labelColor=12142b" alt="LinkedIn"></a>
+  <a href="mailto:asharib2khan@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ffd166?style=for-the-badge&labelColor=12142b" alt="Email"></a>
+  <a href="https://instagram.com/asharibbb_.x"><img src="https://img.shields.io/badge/INSTAGRAM-c9a7ff?style=for-the-badge&labelColor=12142b" alt="Instagram"></a>
+  <a href="https://yeezus-jet.vercel.app"><img src="https://img.shields.io/badge/YEEZUS-ff9f43?style=for-the-badge&labelColor=12142b" alt="YEEZUS studio"></a>
+</p>
+
+I study FinTech at **FAST-NUCES Karachi**, run **[YEEZUS](https://yeezus-jet.vercel.app)** (a small software and product studio) and work as a Frontend AI Engineer Intern at **FlyRank AI**. I build things that real crowds use: live voting, event platforms, payment tools, and AI copilots that talk to enterprise databases.
+
+Many of my best builds are private (client work, competition entries and products in development). They're in the episode list below anyway, marked **PRIVATE BUILD**. Ask me for a walkthrough.
+
+<br>
+
+<img src="./assets/title-episodes.svg" width="100%" alt="Previously on…: Season 2026, the episodes">
+
+<p align="center">
+<a href="https://github.com/Asharib19khan/fiona"><img src="./assets/ep01.svg" width="49%" alt="E01 Fiona: an AI finance team for small businesses. FinTechathon 2026 international track."></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/ep02.svg" width="49%" alt="E02 BAAZ: Pakistan-wide mobility platform (private build)"></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/ep03.svg" width="49%" alt="E03 Battle of the Brands: event site, phone voting and live admin deck (private build)"></a>
+<a href="https://acmw-share-the-moment.vercel.app"><img src="./assets/ep04.svg" width="49%" alt="E04 Chai Connect: four apps for one ACM-W event (live)"></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/ep05.svg" width="49%" alt="E05 SOST Smart Corridor: phone-first trade trust (private build)"></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/ep06.svg" width="49%" alt="E06 Phirao: restaurant return-visit platform on WhatsApp (private build)"></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/ep07.svg" width="49%" alt="E07 NetSleuth: network forensics instrument (private build)"></a>
+<a href="https://github.com/Asharib19khan/typeA_mini"><img src="./assets/ep08.svg" width="49%" alt="E08 Type 19c: natural-language-to-SQL copilot on Oracle 19c"></a>
+<a href="https://github.com/Asharib19khan/skillIssues_gettingOverIt"><img src="./assets/ep09.svg" width="49%" alt="E09 Skill Issue: live tournament game at ACM DevDay 2026"></a>
+<a href="https://github.com/Asharib19khan/kycverificationsystem"><img src="./assets/ep10.svg" width="49%" alt="E10 KYC + AML: identity verification and anti-money-laundering engine"></a>
+<a href="https://luxeandloot.vercel.app"><img src="./assets/ep11.svg" width="49%" alt="E11 Luxe and Loot, Reen: live client storefronts"></a>
+<a href="https://github.com/Asharib19khan/oop-arcade"><img src="./assets/ep12.svg" width="49%" alt="E12 OOP Arcade: one-screen practice arcade for OOP lab finals"></a>
 </p>
 
 <br>
 
-I'm a FinTech student at **FAST-NUCES Karachi** who ships real products for real crowds: voting systems that held up through a live campus event, payment tools for small businesses, games people queued to play, and AI copilots that talk to enterprise databases.
+<img src="./assets/title-stack.svg" width="100%" alt="The Cast: what every episode is built with">
 
-I run **[YEEZUS](https://yeezus-jet.vercel.app)**, a small software and product studio, and I'm a Frontend AI Engineer Intern at **FlyRank AI**.
-
-```text
-now        ▸ NetSleuth: a network forensics instrument with a live map and command palette
-recently   ▸ Battle of the Brands '26: the event site, live voting and admin deck
-           ▸ Fiona: Payment Guardian + 13-week cash forecast (Python OOP + Next.js)
-           ▸ SOST Smart Corridor: phone-first trade trust for Kashgar → Khunjerab → Sost
-recognised ▸ Star Performer: ACM FAST DevDay '26 and PROCOM '26
-```
+<img src="./assets/stack.svg" width="100%" alt="TypeScript, Python, C#, C++, Java, SQL, PL/SQL, Next.js, React, Tailwind, Three.js, Remotion, FastAPI, Flask, ASP.NET, Supabase, Postgres, Oracle 19c, Expo, Unity, OpenCV, Claude API, Cloudflare, Vercel">
 
 <br>
 
-## Selected work
+<img src="./assets/title-stats.svg" width="100%" alt="Ratings: updated daily">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./assets/stats.svg" width="100%" alt="Live GitHub stats: contributions this year, public repositories and most used languages">
 
-**Battle of the Brands '26** &nbsp;`event platform`<br>
-<sub>Next.js · TypeScript · Postgres</sub>
-
-Event site, phone voting and a live admin deck for a university branding competition. Load-tested against a crowd sharing one campus Wi-Fi, so real votes are never silently dropped.
-
-</td>
-<td width="50%" valign="top">
-
-**Fiona** &nbsp;`fintech`<br>
-<sub>Python · Next.js</sub>
-
-A payment guardian with a 13-week cash forecast for small businesses: it shows what's coming in, what's going out, and what to chase first.
-
-[Repo →](https://github.com/Asharib19khan/fiona)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**SOST Smart Corridor** &nbsp;`trade · trust`<br>
-<sub>TypeScript · phone-first</sub>
-
-Reads the receipt, seals the shipment and proves nothing changed along the Kashgar–Khunjerab–Sost trade corridor.
-
-</td>
-<td width="50%" valign="top">
-
-**Type 19c** &nbsp;`AI copilot`<br>
-<sub>Oracle 19c · PL/SQL · Python</sub>
-
-An enterprise natural-language-to-SQL copilot on Oracle Database 19c. You ask in English and it runs grounded queries.
-
-[Repo →](https://github.com/Asharib19khan/typeA_mini)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Skill Issue: DevDay '26** &nbsp;`live game`<br>
-<sub>C# · Unity · ASP.NET</sub>
-
-A climbing-game tournament run live at ACM DevDay '26, with registration-code gating, timed runs, save wipes between players and a real-time leaderboard.
-
-[Repo →](https://github.com/Asharib19khan/skillIssues_gettingOverIt)
-
-</td>
-<td width="50%" valign="top">
-
-**KYC + AML** &nbsp;`compliance`<br>
-<sub>React · Flask · FastAPI · OpenCV · Pandas</sub>
-
-Identity verification with document scanning and face matching, plus an anti-money-laundering engine that detects smurfing over time windows.
-
-[KYC →](https://github.com/Asharib19khan/kycverificationsystem) &nbsp; [AML →](https://github.com/Asharib19khan/aml_sys)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Commerce for real brands** &nbsp;`client work`<br>
-<sub>Next.js · Supabase · Drizzle</sub>
-
-Storefronts with admin vaults for Luxe & Loot and Reen.
-
-[luxe&loot ↗](https://luxeandloot.vercel.app) &nbsp; [Reen ↗](https://reen-bice.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-**MetaSoft · crew26 · YE Vault** &nbsp;`web`<br>
-<sub>Next.js · TypeScript</sub>
-
-A corporate site for a software firm, an event crew hub, and a notes platform for FAST students.
-
-[MetaSoft ↗](https://metasoft-nine.vercel.app) &nbsp; [crew26 ↗](https://crew26.vercel.app) &nbsp; [YE Vault ↗](https://yevault.vercel.app)
-
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-light.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg" width="100%">
+</picture>
 
 <br>
 
-## Stack
+<img src="./assets/title-credits.svg" width="100%" alt="Credits: roles, awards and certifications">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,python,cs,cpp,java&theme=dark" height="40" alt="Languages">
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs&theme=dark" height="40" alt="Frontend">
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,dotnet,supabase,postgres&theme=dark" height="40" alt="Backend">
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=unity,cloudflare,vercel,git&theme=dark" height="40" alt="Platforms">
-</p>
-
-<sub>Also: Oracle 19c / PL/SQL, OpenCV, Pandas, scikit-learn, Claude & OpenAI APIs, Remotion.</sub>
-
-<br>
-
-## Roles
-
-| | |
-|:--|:--|
-| **Frontend AI Engineer Intern** · FlyRank AI | `Jun 2026 →` |
-| **Founder & Principal Engineer** · YEEZUS | `2024 →` |
-| **Campus Ambassador** · RaqamPay, FAST-NUCES | `May 2026 →` |
-| **TechOps** · ACM FAST Karachi | `2025 →` |
-| **Deputy TechOps, Star Performer** · ACM DevDay '26 | `Apr 2026` |
-| **Guest Representative, Star Performer** · PROCOM '26 | `Jan 2026` |
+| Role | Where | When |
+|:--|:--|:--|
+| **Frontend AI Engineer Intern** | FlyRank AI | `Jun 2026 →` |
+| **Founder & Principal Engineer** | YEEZUS | `2024 →` |
+| **Campus Ambassador** | RaqamPay · FAST-NUCES | `May 2026 →` |
+| **TechOps** | ACM FAST Karachi | `2025 →` |
+| **Deputy TechOps** ★ Star Performer | ACM DevDay '26 | `Apr 2026` |
+| **Guest Representative** ★ Star Performer | PROCOM '26 | `Jan 2026` |
+| **Competition entry: Fiona** | FinTechathon '26 International Track (Tsinghua PBCSF × WeBank) | `2026` |
 
 <details>
 <summary><b>Certifications</b></summary>
@@ -158,10 +76,4 @@ A corporate site for a software firm, an event crew hub, and a notes platform fo
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-light.svg">
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Asharib19khan/Asharib19khan/output/snake-dark.svg" width="100%">
-</picture>
-
-<p align="center"><sub>They don't build like us. · Karachi</sub></p>
+<img src="./assets/footer.svg" width="100%" alt="Credits roll: created by Asharib Khan, studio YEEZUS, filmed on location in Karachi. They don't build like us.">
