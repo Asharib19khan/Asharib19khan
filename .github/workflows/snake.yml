@@ -2,11 +2,15 @@ name: profile assets
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: readme-interact
+  cancel-in-progress: false
 
 jobs:
   snake:
@@ -16,8 +20,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?color_snake=#d1a04a&color_dots=#111114,#2a2620,#4f4636,#8a7448,#d1a04a
-            dist/snake-light.svg?color_snake=#08080a&color_dots=#ebe7de,#d8cdb5,#bfa979,#a0823f,#5c4515
+            dist/snake-dark.svg?color_snake=#ff4f8b&color_dots=#0b0e1c,#1d2340,#3b2f6b,#8a3a78,#ff4f8b
+            dist/snake-light.svg?color_snake=#ff4f8b&color_dots=#0b0e1c,#1d2340,#3b2f6b,#8a3a78,#ff4f8b
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -25,18 +29,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  stats:
+  live:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/build_stats.py
+      - run: python scripts/build_stats.py && python scripts/build_now.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh stats" && git push)
+          git add assets/stats.svg assets/now.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: refresh live panels"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 3; done

@@ -1,0 +1,17 @@
+{
+ "board": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "status": "playing",
+ "moves": 0,
+ "last": null,
+ "winline": null
+}

@@ -4,9 +4,21 @@ import base64, os
 HERE = os.path.dirname(__file__)
 OUT = os.path.join(HERE, "..", "assets")
 
-BG, PANEL, LINE = "#08080a", "#0e0e11", "#24242a"
-BONE, MUTE, DIM = "#ece6d8", "#8a857c", "#4a4740"
-AMBER = "#d1a04a"
+BG, PANEL, LINE = "#06080f", "#0b0e1c", "#1d2340"
+BONE, MUTE, DIM = "#e9ecf5", "#7c86a6", "#3b4260"
+AMBER = "#f2b84b"          # lit windows
+PINK, CYAN, VIOLET = "#ff4f8b", "#7fd3e6", "#6b4fa0"   # neon, rain, haze
+
+NEON = """<filter id="neon" x="-20%" y="-60%" width="140%" height="220%">
+<feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="a"/><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/>
+<feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope=".7"/></feComponentTransfer>
+<feMerge><feMergeNode in="b2"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter>"""
+
+NEON_CSS = """
+.on{animation:on 2.2s steps(1) both,buzz 11s 3s infinite}
+@keyframes on{0%{opacity:.12}8%{opacity:1}10%{opacity:.12}22%{opacity:1}24%{opacity:.3}36%,100%{opacity:1}}
+@keyframes buzz{0%,90%,100%{opacity:1}91%{opacity:.4}92.5%{opacity:1}94%{opacity:.55}95%{opacity:1}}
+"""
 
 SANS = "'IT','Inter Tight','Helvetica Neue',Arial,sans-serif"
 SERIF = "'IS','Instrument Serif',Georgia,serif"

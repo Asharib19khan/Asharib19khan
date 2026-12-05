@@ -43,7 +43,7 @@ def main():
         x, d = 48, .1 + i * .15
         y = 62 + i * 78
         out += (f'<g class="r" style="animation-delay:{d:.2f}s">'
-                f'<text x="{x}" y="{y + 38}" font-family="{SANS}" font-size="58" font-weight="900" fill="{BONE}" letter-spacing="-2">{esc(v)}</text>'
+                f'<text x="{x}" y="{y + 38}" font-family="{SANS}" font-size="58" font-weight="900" fill="#ffe0ec" filter="url(#neon)" letter-spacing="-2">{esc(v)}</text>'
                 f'<text x="{x + 170}" y="{y + 14}" font-family="{MONO}" font-size="12" font-weight="500" fill="{AMBER}" letter-spacing="2.5">{k}</text>'
                 f'<text x="{x + 170}" y="{y + 38}" font-family="{SERIF}" font-size="24" fill="{MUTE}">{esc(s)}</text></g>')
         if i < 2:
@@ -51,7 +51,7 @@ def main():
     x0, bw = 760, 330
     out += f'<line class="f" x1="600" y1="40" x2="600" y2="{H - 40}" stroke="{LINE}"/>'
     out += f'<text class="r" x="640" y="50" font-family="{MONO}" font-size="12" font-weight="500" fill="{AMBER}" letter-spacing="2.5">LANGUAGES · PUBLIC CODE</text>'
-    shades = [AMBER, BONE, "#b9b2a3", "#8a857c", "#5f5b54", "#45423c"]
+    shades = [PINK, CYAN, AMBER, "#a98bff", BONE, MUTE]
     for i, (name, size) in enumerate(top):
         pct = size / total
         y = 72 + i * 32
@@ -66,7 +66,7 @@ def main():
     css = """.bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.4s cubic-bezier(.16,1,.3,1) forwards}
 @keyframes grow{to{transform:scaleX(1)}}"""
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{contrib} contributions this year, {repos["totalCount"]} public repositories">'
-           f'<style>{fonts()}{BASE_CSS}{css}</style><defs>{GRAIN}<clipPath id="c"><rect width="{W}" height="{H}" rx="6"/></clipPath></defs>'
+           f'<style>{fonts()}{BASE_CSS}{NEON_CSS}{css}</style><defs>{GRAIN}{NEON}<clipPath id="c"><rect width="{W}" height="{H}" rx="6"/></clipPath></defs>'
            f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{PANEL}"/>{out}'
            f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="6" fill="none" stroke="{LINE}"/>'
            f'<rect width="{W}" height="{H}" filter="url(#grain)" opacity=".06"/></g></svg>')
