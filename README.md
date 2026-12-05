@@ -1,4 +1,4 @@
-<a href="https://asharibkhan.vercel.app"><img src="./assets/header.svg" width="100%" alt="ASHARIB KHAN builds for crowds, capital and machines. Frontend AI Engineer at FlyRank AI, founder of YEEZUS, BS FinTech at FAST-NUCES Karachi, Star Performer at DevDay '26 and PROCOM '26."></a>
+<a href="https://asharibkhan.vercel.app"><img src="./assets/masthead.svg" width="100%" alt="ASHARIB KHAN builds for crowds, capital and machines. Frontend AI Engineer at FlyRank AI, founder of YEEZUS, BS FinTech at FAST-NUCES Karachi, Star Performer at DevDay '26 and PROCOM '26."></a>
 
 <p align="center">
 <a href="https://asharibkhan.vercel.app"><b>Portfolio ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;

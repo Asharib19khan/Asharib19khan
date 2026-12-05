@@ -73,18 +73,18 @@ def header():
 <g class="tick"><text x="0" y="621" font-family="{MONO}" font-size="13" font-weight="500" letter-spacing="2.5">{seq}{seq}{seq}{seq}</text></g>
 {grain(W, H, .09)}
 </g></svg>'''
-    save("header.svg", svg)
+    save("masthead.svg", svg)
 
 
 # ------------------------------------------------------------------ section heading
 def heading(slug, title, sub):
     W, H = 1200, 96
     svg = svg_open(W, H, title)
-    svg += f'''<rect class="r" x="2" y="34" width="10" height="10" fill="{AMBER}"/>
-<text class="r" style="animation-delay:.1s" x="26" y="52" font-family="{SERIF}" font-size="50" fill="{BONE}">{esc(title)}</text>
-<text class="r" style="animation-delay:.3s" x="{W - 2}" y="50" text-anchor="end" font-family="{MONO}" font-size="13" font-weight="500" fill="{MUTE}" letter-spacing="2.5">{esc(sub)}</text>
-<line class="draw" style="animation-delay:.15s" x1="0" y1="80" x2="{W}" y2="80" stroke="{LINE}" stroke-width="1.5"/>
-<line class="draw" style="animation-delay:.35s" x1="0" y1="80" x2="180" y2="80" stroke="{AMBER}" stroke-width="2"/>
+    svg += f'''<rect width="{W}" height="{H}" fill="{BG}"/>{grain(W, H, .08)}<rect class="r" x="28" y="40" width="10" height="10" fill="{AMBER}"/>
+<text class="r" style="animation-delay:.1s" x="52" y="58" font-family="{SERIF}" font-size="50" fill="{BONE}">{esc(title)}</text>
+<text class="r" style="animation-delay:.3s" x="{W - 28}" y="54" text-anchor="end" font-family="{MONO}" font-size="13" font-weight="500" fill="{MUTE}" letter-spacing="2.5">{esc(sub)}</text>
+<line class="draw" style="animation-delay:.15s" x1="28" y1="78" x2="{W - 28}" y2="78" stroke="{LINE}" stroke-width="1.5"/>
+<line class="draw" style="animation-delay:.35s" x1="28" y1="78" x2="208" y2="78" stroke="{AMBER}" stroke-width="2"/>
 </g></svg>'''
     save(f"h-{slug}.svg", svg)
 
