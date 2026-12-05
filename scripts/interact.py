@@ -123,10 +123,13 @@ def game_md(g):
             for c in range(3):
                 i = r * 3 + c
                 v_ = g["board"][i]
-                cells.append(f"**{'✕' if v_ == 'X' else '◯'}**" if v_ else
-                             f"[**{i + 1}**]({issue_link(f'ttt|move|{i + 1}', 'Just press Submit new issue. A GitHub Action will play your move and the bot will answer within a minute.')})")
-            rows.append("| " + " | ".join(cells) + " |")
-        moves = "<p align=\"center\">\n\n| | | |\n|:-:|:-:|:-:|\n" + "\n".join(rows) + "\n\n</p>"
+                if v_:
+                    cells.append(f'<td align="center" width="64" height="48"><b>{"✕" if v_ == "X" else "◯"}</b></td>')
+                else:
+                    href = issue_link(f"ttt|move|{i + 1}", "Just press Submit new issue. A GitHub Action will play your move and the bot will answer within a minute.")
+                    cells.append(f'<td align="center" width="64" height="48"><a href="{href}"><b>{i + 1}</b></a></td>')
+            rows.append("<tr>" + "".join(cells) + "</tr>")
+        moves = '<table align="center">' + "".join(rows) + "</table>"
         hint = "<p align=\"center\"><sub>Click a number, then press <b>Submit new issue</b>. Your X lands and my bot answers in about a minute.</sub></p>"
     else:
         moves = ""
